@@ -1,21 +1,38 @@
-### Hi there 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=NLP+aplicado;RAG+verific%C3%A1vel+%C2%B7+explicabilidade+%C2%B7+GPU" alt="Diego S. N. dos Santos" />
+</h1>
 
-<div align="center">  
-  <a href="https://iamdiegosanches.github.io/" target="_blank" >https://iamdiegosanches.github.io/</a>
+<p align="center">
+  <a href="https://linkedin.com/in/iamdiegosanches"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://iamdiegosanches.github.io"><img src="https://img.shields.io/badge/Site_pessoal-24292F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Site pessoal" /></a>
+</p>
 
-</div>
-<br/>
-<div align="center">
-  <!-- <a href="https://iamdiegosanches.github.io/" target="_blank">
-    <img src="https://24.media.tumblr.com/3cda39ce1bcfadd36e6a15cd91c0140e/tumblr_n3zk0j8N6r1s199fdo1_400.gif" alt="Enter The Wired" width="40%" style="border: 2px solid #00ff41; border-radius: 6px; box-shadow: 0 0 10px #00ff41;" />
-  </a> -->
-  <br>
-</div>
+## 👨‍💻 Sobre mim
 
-<br>
+- 💼 Desenvolvedor de software na **Clube FII**.
+- 🔬 Pesquisa em **NLP aplicado**, com modelos baseados em transformers.
+- ⚡ Pesquisa em **construção de grafo de Gabriel otimizado em GPU**.
 
-<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/iamdiegosanches/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-</div>
+## 🚀 Projetos em destaque
+
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [**FHEL**](https://github.com/iamdiegosanches/fhel) | Framework hierárquico para explicabilidade linguística | Python |
+| [**verigraph**](https://github.com/iamdiegosanches/verigraph) | Sistema de RAG verificável com busca híbrida, grafo de conhecimento e avaliação contínua | Python |
+<!-- Adicione aqui o repositório do artigo do grafo de Gabriel em GPU quando estiver público. -->
+<!-- Adicione aqui um quarto projeto, se houver um apresentável. -->
+
+## 🛠️ Stack
+
+**NLP & Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Desenvolvimento & Ferramentas**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)

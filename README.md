@@ -17,10 +17,9 @@
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
+| [**tokfert**](https://github.com/iamdiegosanches/tokfert) | Pré-projeto: a fertilidade do tokenizador prejudica mais a recuperação em contexto em modelos de estado fixo (Mamba-2, Gated DeltaNet) do que em transformers, em português? Com pré-registro. | Python · PyTorch |
 | [**FHEL**](https://github.com/iamdiegosanches/fhel) | Framework hierárquico para explicabilidade linguística | Python |
 | [**verigraph**](https://github.com/iamdiegosanches/verigraph) | Sistema de RAG verificável com busca híbrida, grafo de conhecimento e avaliação contínua | Python |
-<!-- Adicione aqui o repositório do artigo do grafo de Gabriel em GPU quando estiver público. -->
-<!-- Adicione aqui um quarto projeto, se houver um apresentável. -->
 
 ## 🛠️ Stack
 

@@ -12,6 +12,7 @@
 - 💼 Desenvolvedor de software na **Clube FII**.
 - 🔬 Pesquisa em **NLP aplicado**, com modelos baseados em transformers.
 - ⚡ Pesquisa em **construção de grafo de Gabriel otimizado em GPU**.
+- 💻 Autor de [*Mining Discursive and Interactional Signals in Public Teleconsultation Platforms: A Deep Learning Approach to Referral Conduct Analysis*](https://sol.sbc.org.br/index.php/sbcas_estendido/article/view/43850) SBCAS 2026, [*Dados de Saúde Processados via MASSA: Aceleração em GPU de um Classificador Baseado em Grafos*](https://sol.sbc.org.br/index.php/sbcas/article/view/42856) SBCAS 2026 e [*GPU-Accelerated Construction of the Gabriel Graph: Parallelization Strategies and Applications to Large-Margin Classification and Graph-Based Clustering*](https://arxiv.org/abs/2610.28759).
 
 ## 🚀 Projetos em destaque
 

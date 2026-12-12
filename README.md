@@ -12,13 +12,21 @@
 - 💼 Desenvolvedor de software na **Clube FII**.
 - 🔬 Pesquisa em **NLP aplicado**, com modelos baseados em transformers.
 - ⚡ Pesquisa em **construção de grafo de Gabriel otimizado em GPU**.
-- 💻 Autor de [*Mining Discursive and Interactional Signals in Public Teleconsultation Platforms: A Deep Learning Approach to Referral Conduct Analysis*](https://sol.sbc.org.br/index.php/sbcas_estendido/article/view/43850) SBCAS 2026, [*Dados de Saúde Processados via MASSA: Aceleração em GPU de um Classificador Baseado em Grafos*](https://sol.sbc.org.br/index.php/sbcas/article/view/42856) SBCAS 2026 e [*GPU-Accelerated Construction of the Gabriel Graph: Parallelization Strategies and Applications to Large-Margin Classification and Graph-Based Clustering*](https://arxiv.org/abs/2610.28759).
 
-## 🚀 Projetos em destaque
+## 📄 Publicações
+
+| Ano | Onde | Trabalho | Tema |
+| --- | --- | --- | --- |
+| 2026 | SBCAS | [**Mining Discursive and Interactional Signals in Public Teleconsultation Platforms: A Deep Learning Approach to Referral Conduct Analysis**](https://sol.sbc.org.br/index.php/sbcas_estendido/article/view/43850) | NLP em teleconsultas do sistema público de saúde |
+| 2026 | SBCAS | [**Dados de Saúde Processados via MASSA: Aceleração em GPU de um Classificador Baseado em Grafos**](https://sol.sbc.org.br/index.php/sbcas/article/view/42856) | Classificação baseada em grafos acelerada em GPU, aplicada a dados de saúde |
+| 2026 | arXiv | [**GPU-Accelerated Construction of the Gabriel Graph: Parallelization Strategies and Applications to Large-Margin Classification and Graph-Based Clustering**](https://arxiv.org/abs/2610.28759) | Construção do grafo de Gabriel em GPU, com aplicações em classificação e clusterização |
+| 2026 | SBPO | [**Auto-GG: Agrupamento Autônomo de Dados com Geometrias Não-Convexas via Grafos Planares**](https://proceedings.science/proceedings/sbpo-2026/paper/232794?lang=pt-br) | Clusterização sem número de clusters definido, usando o grafo de Gabriel |
+
+## 🚀 Projetos
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| [**tokfert**](https://github.com/iamdiegosanches/tokfert) | Pré-projeto: a fertilidade do tokenizador prejudica mais a recuperação em contexto em modelos de estado fixo (Mamba-2, Gated DeltaNet) do que em transformers, em português? Com pré-registro. | Python · PyTorch |
+| [**tokfert**](https://github.com/iamdiegosanches/tokfert) | A fertilidade do tokenizador custa mais recuperação em contexto a modelos de estado fixo do que à atenção? Estudo sintético pré-registrado: resultado nulo pelo critério pré-registrado e queda exploratória entre 3 e 6 tokens por palavra em Mamba-2 e Gated DeltaNet. | Python · PyTorch |
 | [**FHEL**](https://github.com/iamdiegosanches/fhel) | Framework hierárquico para explicabilidade linguística | Python |
 | [**verigraph**](https://github.com/iamdiegosanches/verigraph) | Sistema de RAG verificável com busca híbrida, grafo de conhecimento e avaliação contínua | Python |
 
